@@ -151,6 +151,13 @@ header{
     padding-left: 70px;
 
 }
+
+.fixed-size {
+    width: 100%;        
+    height: 400px;      
+    object-fit: cover;  
+    border-radius: 8px; 
+  }
 @media (max-width: 767.98px) {
     .about{
         text-align: center;
@@ -159,6 +166,15 @@ header{
         text-align: center;
         padding-left: 0px;
         margin-top: 30px;
+    }
+
+    .boutonform{
+        display: block;
+        margin: 0 auto;
+    }
+    /* Add specific width to the button if needed */
+    .boutonform.btn {
+        min-width: 200px;
     }
 
 }
